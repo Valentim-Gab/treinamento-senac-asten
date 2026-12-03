@@ -4,7 +4,7 @@
 
 Português | [English](README.en.md)
 
-Projeto do treinamento de desenvolvimento web fullstack da Asten no Senac: uma lista de tarefas com autenticação, construída do zero com **React** no frontend e **Node.js + Express** no backend, ambos em TypeScript.
+Projeto do treinamento de desenvolvimento web fullstack que ministrei no Senac pela Asten: uma lista de tarefas com autenticação, construída do zero com **React** no frontend e **Node.js + Express** no backend, ambos em TypeScript.
 
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -22,7 +22,7 @@ O objetivo do treinamento é percorrer, passo a passo, a construção de uma apl
 
 O repositório tem três partes:
 
-- **`backend/` e `frontend/`**: o código desenvolvido durante o treinamento.
+- **`backend/` e `frontend/`**: o código desenvolvido junto com a turma durante o treinamento.
 - **`Backend Instruções.txt` e `Frontend Instruções.txt`**: o roteiro de cada etapa, com os comandos de instalação, as configurações de `tsconfig` e Vite e os scripts SQL.
 - **`treinamento-senac-original/`**: o projeto de referência, com recursos extras como página exclusiva para administradores, página 404, serviço de usuários e uma coleção do Bruno com as requisições da API.
 

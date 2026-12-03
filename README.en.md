@@ -4,7 +4,7 @@
 
 [Português](README.md) | English
 
-Project from Asten's fullstack web development training at Senac: a to-do list with authentication, built from scratch with **React** on the frontend and **Node.js + Express** on the backend, both in TypeScript.
+Project from the fullstack web development training I taught at Senac on behalf of Asten: a to-do list with authentication, built from scratch with **React** on the frontend and **Node.js + Express** on the backend, both in TypeScript.
 
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -22,7 +22,7 @@ The training walks step by step through building a complete web application: cre
 
 The repository has three parts:
 
-- **`backend/` and `frontend/`**: the code developed during the training.
+- **`backend/` and `frontend/`**: the code built together with the class during the training.
 - **`Backend Instruções.txt` and `Frontend Instruções.txt`**: the script for each step, with install commands, `tsconfig` and Vite settings, and the SQL scripts.
 - **`treinamento-senac-original/`**: the reference project, with extras such as an admin-only page, a 404 page, a user service and a Bruno collection with the API requests.
 
