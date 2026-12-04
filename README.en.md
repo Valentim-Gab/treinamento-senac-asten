@@ -4,7 +4,7 @@
 
 [Português](README.md) | English
 
-Project from the fullstack web development training I taught at Senac on behalf of Asten: a to-do list with authentication, built from scratch with **React** on the frontend and **Node.js + Express** on the backend, both in TypeScript.
+Project from the Full Stack web development training I taught at Senac on behalf of Asten: a to-do list with authentication, built from scratch with **React** on the frontend and **Node.js + Express** on the backend, both in TypeScript.
 
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -88,7 +88,7 @@ npm run dev
 
 ## Author
 
-**Gabriel Valentim Xavier de Arruda**, Fullstack developer specialized in Frontend.
+**Gabriel Valentim Xavier de Arruda**, Full Stack software developer and Tech Lead, focused on Frontend.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-valentim.software-8B6CF0?style=flat-square)](https://valentim.software)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentim--gab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentim-gab)
